@@ -10,7 +10,7 @@
 
 (modus-themes-include-derivatives-mode 1)
 ;; (standard-themes-take-over-modus-themes-mode 1)
-(modus-themes-load-theme 'ef-owl)
+;; (modus-themes-load-theme 'ef-melissa-dark)
 
 ;; Doom exposes five (optional) variables for controlling fonts in Doom:
 ;;
@@ -35,8 +35,7 @@
 ;; There are two ways to load a theme. Both assume the theme is installed and
 ;; available. You can either set `doom-theme' or manually load a theme with the
 ;; `load-theme' function. This is the default:
-(setq doom-theme 'ef-owl
-      ;;doom-font (font-spec :family "Aporetic Sans Mono Term SmEx" :size 10.0)
+(setq doom-theme 'doom-gruvbox
       ;;doom-font (font-spec :family "Aporetic Sans Mono" :size 10.0 :weight 'medium)
       ;;doom-font (font-spec :family "CommitMono" :size 10.0)
       ;;doom-font (font-spec :family "Iosevka Custom Semi-Extended" :size 10.0)
@@ -45,7 +44,10 @@
       ;;doom-font "Monoid:size=10:style=Retina"
       ;;doom-font "Monoid:size=10"
       ;;doom-font (font-spec :family "Iosevka" :size 8.0)
-      doom-font "Iosevka:pixelsize=11"
+      ;; doom-font "Aporetic Sans Mono:pixelsize=11:weight=Semibold"
+      doom-font (font-spec :family "Aporetic Sans Mono" :size 10.0 :weight 'medium)
+      ;; doom-font (font-spec :family "Iosevka Term" :size 10.0 :weight 'semi-bold)
+      ;; doom-font "Iosevka Term:pixelsize=11:weight=Semibold"
       ;;doom-font "Iosevka Term:size=10"
       ;;doom-font "EnvyCodeR Nerd Font Mono:size=12"
       ;;doom-font (font-spec :family "EnvyCodeR Nerd Font Mono" :size 8.0 :spacing 100)
@@ -55,7 +57,7 @@
       ;;doom-font (font-spec :family "CommitMonoDev5" :size 8.0 :spacing 100 :slant 'normal)
       ;;doom-font (font-spec :family "Hack" :size 9.0)
       ;;doom-font "Terminus:pixelsize=12:antialias=off"
-      ;;doom-font (font-spec :family "IBM Plex Mono" :size 8.0 :weight 'normal :spacing 110)
+      ;; doom-font (font-spec :family "IBM Plex Mono" :size 8.0 :weight 'normal)
       ;;doom-font "GohuFont uni11 Nerd Font Mono:pixelsize=11:antialias=on"
       ;;doom-font "Gohu GohuFont:pixelsize=11:antialias=off"
       ;;doom-font "Unifont:pixelsize=16:antialias=off"
@@ -169,14 +171,14 @@
 
 ;; This determines the style of line numbers in effect. If set to `nil', line
 ;; numbers are disabled. For relative line numbers, set this to `relative'.
-(setq display-line-numbers-type 'relative)
+(setq display-line-numbers-type 'nil)
 
 (global-hl-line-mode -1)
 (hl-line-mode -1)
 
 ;;(setq doom-modeline-height 10)
 (setq +modeline-height 10)
-(setq scroll-margin 10)
+(setq scroll-margin 0)
 
 (after! compile
   (setq compilation-scroll-output t)
